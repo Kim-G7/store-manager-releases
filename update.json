@@ -1,0 +1,9 @@
+{
+  "name": "Store Manager",
+  "version": "0.1.0",
+  "file": "Store-Manager-Setup-0.1.0.exe",
+  "size": 187526533,
+  "sha512": "hxqbO2JYwXnSPsHh+vVlPlCRWrwbmamvjm43yP+jN4EHEge5jZmmrIsJKPI9YaxUwasq9+6Vqw059Lmyr+H0ng==",
+  "date": "2026-12-05T17:15:34.171Z",
+  "notes": "The first release of Store Manager for Windows: the shop server, recording and the camera checks in one app. Connect cameras over Wi-Fi or cable (it finds them, logs in and shows the picture), by their QR sticker, or by address; then choose which camera watches the counter and which the cash box, and mark them on the picture."
+}
