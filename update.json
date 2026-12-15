@@ -1,9 +1,9 @@
 {
   "name": "Store Manager",
-  "version": "0.2.0",
-  "file": "Store-Manager-Setup-0.2.0.exe",
-  "size": 187594820,
-  "sha512": "hUwpxb9WxSO1sTEMoA8tRW0ePU+C/havnyuwZoUB1c6JCFNZv88DeGvzIlM9lScXSxHsO4a/lGdWqYfBZifotg==",
-  "date": "2026-12-14T19:34:56.611Z",
-  "notes": "Store Manager 0.2: four modules you can turn on and off (Sales & stock, Cameras, Staff, Insights), joined by a shared event system. All your shops under one owner account: set up the first shop, then add your other shops, and on each other shop's laptop choose \"Another shop of my business\". Give each camera a job (entrance, queue, counter, cash box, shelves, stockroom, staff entrance) that chooses what it watches: people in and out, products taken and put back, stock at the stock door. Recordings move from the laptop's disk to each drive you add, in order, with a warning at 10 GB left; old footage is only cleared with a manager's go-ahead. The till takes barcodes or SKUs and prints receipts. New pages for purchasing, returns and cash, incidents, customers, shifts and tasks, activity, insights and the shop's hardware. Your data is kept."
+  "version": "0.2.1",
+  "file": "Store-Manager-Setup-0.2.1.exe",
+  "size": 187607370,
+  "sha512": "cGzzQf6BhqxU0HZo8WsICrgDOc1plMURy3uxg4RVflvyZrnh7np7muFDk26nCcRLQYKbIdz5IUpwN+0HbyKVzg==",
+  "date": "2026-12-15T13:20:51.473Z",
+  "notes": "Store Manager 0.2.1. New look on the computer: the menu down the left with the shop's name, pages grouped by module, light or dark, and a header with the page title and New sale. A camera wall shows every camera at once (1, 4, 9, 16, or one big with the rest around it), each with its job and what it found today, a list of which cameras are online, and a 24-hour timeline to play any moment back. Stock is now a products table with photo, category, SKU, price, margin, stock and status, and products can be taken off sale and put back. Prices stay in US dollars by default. Also in 0.2: four modules you can turn on and off (Sales & stock, Cameras, Staff, Insights), joined by a shared event system; all your shops under one owner account; a job for each camera (entrance, queue, counter, cash box, shelves, stockroom, staff entrance); recordings that move from the laptop's disk to each drive you add, in order, with a warning at 10 GB left; barcode or SKU at the till, and receipts. Your data is kept."
 }
