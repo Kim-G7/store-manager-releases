@@ -1,9 +1,9 @@
 {
   "name": "Store Manager",
-  "version": "0.2.1",
-  "file": "Store-Manager-Setup-0.2.1.exe",
-  "size": 187607370,
-  "sha512": "cGzzQf6BhqxU0HZo8WsICrgDOc1plMURy3uxg4RVflvyZrnh7np7muFDk26nCcRLQYKbIdz5IUpwN+0HbyKVzg==",
-  "date": "2026-12-15T13:20:51.473Z",
-  "notes": "Store Manager 0.2.1. New look on the computer: the menu down the left with the shop's name, pages grouped by module, light or dark, and a header with the page title and New sale. A camera wall shows every camera at once (1, 4, 9, 16, or one big with the rest around it), each with its job and what it found today, a list of which cameras are online, and a 24-hour timeline to play any moment back. Stock is now a products table with photo, category, SKU, price, margin, stock and status, and products can be taken off sale and put back. Prices stay in US dollars by default. Also in 0.2: four modules you can turn on and off (Sales & stock, Cameras, Staff, Insights), joined by a shared event system; all your shops under one owner account; a job for each camera (entrance, queue, counter, cash box, shelves, stockroom, staff entrance); recordings that move from the laptop's disk to each drive you add, in order, with a warning at 10 GB left; barcode or SKU at the till, and receipts. Your data is kept."
+  "version": "0.2.2",
+  "file": "Store-Manager-Setup-0.2.2.exe",
+  "size": 187608052,
+  "sha512": "TexbJOrLZkCT3QkDsDc7XFzPPH4W95gBG70XNnfD8jXF9FOoPbvslAnhJ+uPlMANLKJJmlk6IYibYpjsCzRJww==",
+  "date": "2026-12-15T15:09:01.765Z",
+  "notes": "Store Manager 0.2.2. You can now see when an update is out: a gold Update button in the header on every page (owner and managers), and a dot on This computer, which is now in the menu. It looks for updates by itself every hour, and Check for updates in the tray and the Help menu tells you what it found."
 }

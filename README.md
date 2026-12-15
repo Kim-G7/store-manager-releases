@@ -20,4 +20,5 @@ folder.
 
 **Publishing:** push a new installer with its `update.json` and the
 [Publish a release](.github/workflows/publish.yml) workflow checks the installer against `update.json` (size and
-SHA-512) and makes the `v<version>` release with both files. A version is only released once.
+SHA-512) and makes the `v<version>` release with both files. A version is only released once. The older releases
+are then removed (their tags stay), so only the newest installer is offered here.
