@@ -17,3 +17,7 @@ This repository holds only the installers and the update files. Installed copies
 
 ffmpeg is FFmpeg 6.1.1 (GPL v3); its licence and where its source is are in the installed app's `resources\ffmpeg`
 folder.
+
+**Publishing:** push a new installer with its `update.json` and the
+[Publish a release](.github/workflows/publish.yml) workflow checks the installer against `update.json` (size and
+SHA-512) and makes the `v<version>` release with both files. A version is only released once.

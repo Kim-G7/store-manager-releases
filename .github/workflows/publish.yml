@@ -1,0 +1,59 @@
+# Publishes a release whenever a new update.json is pushed with its installer.
+#
+# The installer (Git LFS) is checked against update.json (size and SHA-512) before anything is published, and a
+# version is only ever released once. Installed copies then find it at releases/latest/download/update.json.
+name: Publish a release
+
+on:
+  push:
+    paths: ["update.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Check the installer against update.json
+        id: check
+        run: |
+          set -euo pipefail
+          v=$(jq -r '.version' update.json)
+          f=$(jq -r '.file' update.json)
+          case "$v" in (*[!0-9.]*|"") echo "::error::Bad version '$v'"; exit 1;; esac
+          case "$f" in (*/*|"") echo "::error::Bad file name '$f'"; exit 1;; esac
+          test -f "$f" || { echo "::error::$f is not in this commit"; exit 1; }
+          size=$(stat -c %s "$f")
+          want=$(jq -r '.size' update.json)
+          test "$size" = "$want" || { echo "::error::$f is $size bytes; update.json says $want"; exit 1; }
+          sha=$(openssl dgst -sha512 -binary "$f" | base64 -w0)
+          test "$sha" = "$(jq -r '.sha512' update.json)" || { echo "::error::$f does not match the SHA-512 in update.json"; exit 1; }
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "file=$f" >> "$GITHUB_OUTPUT"
+          echo "Checked $f ($size bytes) for version $v"
+
+      - name: Publish v${{ steps.check.outputs.version }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.check.outputs.version }}
+          F: ${{ steps.check.outputs.file }}
+        run: |
+          set -euo pipefail
+          if gh release view "v$V" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "v$V is already released; nothing to do."
+            exit 0
+          fi
+          jq -r '.notes' update.json > notes.txt
+          gh release create "v$V" "$F" update.json --repo "$GITHUB_REPOSITORY" \
+            --title "Store Manager $V" --notes-file notes.txt --target "$GITHUB_SHA" --latest
+          echo "Published https://github.com/$GITHUB_REPOSITORY/releases/tag/v$V"
