@@ -1,9 +1,9 @@
 {
   "name": "Store Manager",
-  "version": "0.2.2",
-  "file": "Store-Manager-Setup-0.2.2.exe",
-  "size": 187608052,
-  "sha512": "TexbJOrLZkCT3QkDsDc7XFzPPH4W95gBG70XNnfD8jXF9FOoPbvslAnhJ+uPlMANLKJJmlk6IYibYpjsCzRJww==",
-  "date": "2026-12-15T15:09:01.765Z",
-  "notes": "Store Manager 0.2.2. You can now see when an update is out: a gold Update button in the header on every page (owner and managers), and a dot on This computer, which is now in the menu. It looks for updates by itself every hour, and Check for updates in the tray and the Help menu tells you what it found."
+  "version": "0.3.0",
+  "file": "Store-Manager-Setup-0.3.0.exe",
+  "size": 187619113,
+  "sha512": "S6+M/f2LTNrAyunx4/2izR0xx0AHZKhuqJHo42FHZMgwo49t3zDx9+chMsxGWQky8sDdXL56ALZAVrFVXzCiJQ==",
+  "date": "2026-12-16T09:30:22.512Z",
+  "notes": "Live video from every camera, on the camera wall and each camera's page, with HD on request. Reach the shop from anywhere: This computer sets up Tailscale (download, sign in, share), private to your own devices. Pages keep their place when they refresh. Every part of Store Manager is always on; the Modules page is gone."
 }
